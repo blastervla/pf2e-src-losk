@@ -1,0 +1,904 @@
+{
+  "resources": [
+    {
+      "id": "shroudwing__losk_",
+      "name": "Shroudwing",
+      "path": "resources/monster_shroudwing_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "feat_guard_s_fury__losk_",
+      "name": "Guard's Fury",
+      "path": "resources/feat_guard_s_fury_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "radiant_globe__losk_",
+      "name": "Radiant Globe",
+      "path": "resources/spell_radiant_globe_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_battlefield_agility__losk_",
+      "name": "Battlefield Agility",
+      "path": "resources/feat_battlefield_agility_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_aura_of_confidence__losk_",
+      "name": "Aura of Confidence",
+      "path": "resources/feat_aura_of_confidence_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_wyldsinger__losk_",
+      "name": "Wyldsinger",
+      "path": "resources/feat_wyldsinger_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "prophet_of_kalistrade__losk_",
+      "name": "Prophet of Kalistrade",
+      "path": "resources/archetype_prophet_of_kalistrade_losk.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_spectral_dagger__losk_",
+      "name": "Spectral Dagger",
+      "path": "resources/feat_spectral_dagger_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_basic_prophet_spellcasting__losk_",
+      "name": "Basic Prophet Spellcasting",
+      "path": "resources/feat_basic_prophet_spellcasting_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_guillotine_blade__losk_",
+      "name": "Guillotine Blade",
+      "path": "resources/feat_guillotine_blade_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_protective_strike__losk_",
+      "name": "Protective Strike",
+      "path": "resources/feat_protective_strike_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lion_s_pelt_leather__losk_",
+      "name": "Lion's Pelt (leather)",
+      "path": "resources/armor_lion_s_pelt_leather_losk.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "walcofinde__losk_",
+      "name": "Walcofinde",
+      "path": "resources/monster_walcofinde_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "taldogis_badge__losk_",
+      "name": "Taldogis Badge",
+      "path": "resources/item_taldogis_badge_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.116146+00:00"
+    },
+    {
+      "id": "trade_items__losk_",
+      "name": "Trade Items",
+      "path": "resources/spell_trade_items_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "blackjacket__losk_",
+      "name": "Blackjacket",
+      "path": "resources/archetype_blackjacket_losk.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_fiend_slayer__losk_",
+      "name": "Fiend Slayer",
+      "path": "resources/feat_fiend_slayer_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ulfen_guard_dedication__losk_",
+      "name": "Ulfen Guard Dedication",
+      "path": "resources/feat_ulfen_guard_dedication_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "eagle_knight__losk_",
+      "name": "Eagle Knight",
+      "path": "resources/archetype_eagle_knight_losk.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "veil_of_spirits__losk_",
+      "name": "Veil of Spirits",
+      "path": "resources/spell_veil_of_spirits_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "avenging_wildwood__losk_",
+      "name": "Avenging Wildwood",
+      "path": "resources/spell_avenging_wildwood_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_soul_well__losk_",
+      "name": "Soul Well",
+      "path": "resources/feat_soul_well_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bolster_ally__losk_",
+      "name": "Bolster Ally",
+      "path": "resources/feat_bolster_ally_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_crimson_godsblood_serum__losk_",
+      "name": "Moderate Crimson Godsblood Serum",
+      "path": "resources/item_moderate_crimson_godsblood_serum_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.110382+00:00"
+    },
+    {
+      "id": "elemental_sheath__losk_",
+      "name": "Elemental Sheath",
+      "path": "resources/spell_elemental_sheath_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_fling_head__losk_",
+      "name": "Fling Head",
+      "path": "resources/feat_fling_head_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "jaws_of_the_grogrisant__losk_",
+      "name": "Jaws of the Grogrisant",
+      "path": "resources/item_jaws_of_the_grogrisant_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.112338+00:00"
+    },
+    {
+      "id": "feat_even_the_odds__losk_",
+      "name": "Even the Odds",
+      "path": "resources/feat_even_the_odds_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "defended_by_spirits__losk_",
+      "name": "Defended by Spirits",
+      "path": "resources/spell_defended_by_spirits_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_stunning_surprise__losk_",
+      "name": "Stunning Surprise",
+      "path": "resources/feat_stunning_surprise_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "eagles_cry__losk_",
+      "name": "Eagle's Cry",
+      "path": "resources/spell_eagle_s_cry_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_belay_that__losk_",
+      "name": "Belay That!",
+      "path": "resources/feat_belay_that!_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_instrument_of_death__losk_",
+      "name": "Instrument of Death",
+      "path": "resources/feat_instrument_of_death_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kols_s_oath__losk_",
+      "name": "Kols's Oath",
+      "path": "resources/item_kols_s_oath_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.112969+00:00"
+    },
+    {
+      "id": "vorvorak__losk_",
+      "name": "Vorvorak",
+      "path": "resources/monster_vorvorak_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "lesser_crimson_godsblood_serum__losk_",
+      "name": "Lesser Crimson Godsblood Serum",
+      "path": "resources/item_lesser_crimson_godsblood_serum_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.110137+00:00"
+    },
+    {
+      "id": "feat_sacred_weapon__losk_",
+      "name": "Sacred Weapon",
+      "path": "resources/feat_sacred_weapon_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "corbayrant__losk_",
+      "name": "Corbayrant",
+      "path": "resources/monster_corbayrant_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "feat_prolific_prophet_spellcasting__losk_",
+      "name": "Prolific Prophet Spellcasting",
+      "path": "resources/feat_prolific_prophet_spellcasting_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pain_of_ages__losk_",
+      "name": "Pain of Ages",
+      "path": "resources/spell_pain_of_ages_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_fortune_s_favor__losk_",
+      "name": "Fortune's Favor",
+      "path": "resources/feat_fortune_s_favor_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_klingegeist__losk_",
+      "name": "Klingegeist",
+      "path": "resources/feat_klingegeist_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "manifestation_of_spirits__losk_",
+      "name": "Manifestation of Spirits",
+      "path": "resources/spell_manifestation_of_spirits_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_free_heart__losk_",
+      "name": "Free Heart",
+      "path": "resources/feat_free_heart_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "fan_buckler__losk_",
+      "name": "Fan Buckler",
+      "path": "resources/item_fan_buckler_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.111181+00:00"
+    },
+    {
+      "id": "lion_s_pelt_chain__losk_",
+      "name": "Lion's Pelt (chain)",
+      "path": "resources/armor_lion_s_pelt_chain_losk.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "lion_blade__losk_",
+      "name": "Lion Blade",
+      "path": "resources/archetype_lion_blade_losk.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "paws_of_the_grogrisant__losk_",
+      "name": "Paws of the Grogrisant",
+      "path": "resources/item_paws_of_the_grogrisant_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.114301+00:00"
+    },
+    {
+      "id": "breath_of_freedom__losk_",
+      "name": "Breath of Freedom",
+      "path": "resources/item_breath_of_freedom_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.109889+00:00"
+    },
+    {
+      "id": "splinter_of_finality__losk_",
+      "name": "Splinter of Finality",
+      "path": "resources/item_splinter_of_finality_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.115840+00:00"
+    },
+    {
+      "id": "feat_lion_s_magic__losk_",
+      "name": "Lion's Magic",
+      "path": "resources/feat_lion_s_magic_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_defender_s_grit__losk_",
+      "name": "Defender's Grit",
+      "path": "resources/feat_defender_s_grit_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spiritual_transport__losk_",
+      "name": "Spiritual Transport",
+      "path": "resources/spell_spiritual_transport_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "spiritual_renewal__losk_",
+      "name": "Spiritual Renewal",
+      "path": "resources/spell_spiritual_renewal_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_master_prophet_spellcasting__losk_",
+      "name": "Master Prophet Spellcasting",
+      "path": "resources/feat_master_prophet_spellcasting_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "goldpebble__losk_",
+      "name": "Goldpebble",
+      "path": "resources/monster_goldpebble_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "capital_dividend__losk_",
+      "name": "Capital Dividend",
+      "path": "resources/spell_capital_dividend_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_lethal_edge__losk_",
+      "name": "Lethal Edge",
+      "path": "resources/feat_lethal_edge_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "losk",
+      "name": "source_losk",
+      "path": "resources/source_source_losk.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "resonating_crystal_boots__losk_",
+      "name": "Resonating Crystal Boots",
+      "path": "resources/item_resonating_crystal_boots_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.114554+00:00"
+    },
+    {
+      "id": "forest_of_gates__losk_",
+      "name": "Forest of Gates",
+      "path": "resources/spell_forest_of_gates_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "warping_pull__losk_",
+      "name": "Warping Pull",
+      "path": "resources/spell_warping_pull_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_interposing_crowd__losk_",
+      "name": "Interposing Crowd",
+      "path": "resources/feat_interposing_crowd_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_nothing_personal__losk_",
+      "name": "Nothing Personal",
+      "path": "resources/feat_nothing_personal_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_immediate_rebuke__losk_",
+      "name": "Immediate Rebuke",
+      "path": "resources/feat_immediate_rebuke_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "twilight_tattoo__losk_",
+      "name": "Twilight Tattoo",
+      "path": "resources/item_twilight_tattoo_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.117655+00:00"
+    },
+    {
+      "id": "greater_bolka_s_blessing__losk_",
+      "name": "Greater Bolka's Blessing",
+      "path": "resources/item_greater_bolka_s_blessing_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.109730+00:00"
+    },
+    {
+      "id": "feat_haunting_memories__losk_",
+      "name": "Haunting Memories",
+      "path": "resources/feat_haunting_memories_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stifle_flames__losk_",
+      "name": "Stifle Flames",
+      "path": "resources/feat_stifle_flames_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_tight_follower__losk_",
+      "name": "Tight Follower",
+      "path": "resources/feat_tight_follower_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_primal_guardian__losk_",
+      "name": "Primal Guardian",
+      "path": "resources/feat_primal_guardian_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_soul_bleed__losk_",
+      "name": "Soul Bleed",
+      "path": "resources/feat_soul_bleed_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_crowd_mastery__losk_",
+      "name": "Crowd Mastery",
+      "path": "resources/feat_crowd_mastery_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "torn_quartet__losk_",
+      "name": "Torn Quartet",
+      "path": "resources/monster_torn_quartet_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "lamp_blighter__losk_",
+      "name": "Lamp Blighter",
+      "path": "resources/monster_lamp_blighter_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "menacing_lament__losk_",
+      "name": "Menacing Lament",
+      "path": "resources/spell_menacing_lament_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "greater_crimson_godsblood_serum__losk_",
+      "name": "Greater Crimson Godsblood Serum",
+      "path": "resources/item_greater_crimson_godsblood_serum_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.110636+00:00"
+    },
+    {
+      "id": "screaming_pinion__losk_",
+      "name": "Screaming Pinion",
+      "path": "resources/item_screaming_pinion_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.114922+00:00"
+    },
+    {
+      "id": "ulfen_guard__losk_",
+      "name": "Ulfen Guard",
+      "path": "resources/archetype_ulfen_guard_losk.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_lion_blade_dedication__losk_",
+      "name": "Lion Blade Dedication",
+      "path": "resources/feat_lion_blade_dedication_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "equal_footing__losk_",
+      "name": "Equal Footing",
+      "path": "resources/spell_equal_footing_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_expeditious_advance__losk_",
+      "name": "Expeditious Advance",
+      "path": "resources/feat_expeditious_advance_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "godrending_ammunition__losk_",
+      "name": "Godrending Ammunition",
+      "path": "resources/item_godrending_ammunition_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.111537+00:00"
+    },
+    {
+      "id": "feat_spy_s_countermeasures__losk_",
+      "name": "Spy's Countermeasures",
+      "path": "resources/feat_spy_s_countermeasures_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_flickering_twirl__losk_",
+      "name": "Flickering Twirl",
+      "path": "resources/feat_flickering_twirl_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "attacked_from_within__losk_",
+      "name": "Attacked from Within",
+      "path": "resources/spell_attacked_from_within_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "friendly_push__losk_",
+      "name": "Friendly Push",
+      "path": "resources/spell_friendly_push_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_inspiring_recitation__losk_",
+      "name": "Inspiring Recitation",
+      "path": "resources/feat_inspiring_recitation_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wylderheart__losk_",
+      "name": "Wylderheart",
+      "path": "resources/archetype_wylderheart_losk.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_guarded_mind__losk_",
+      "name": "Guarded Mind",
+      "path": "resources/feat_guarded_mind_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_slowing_strike__losk_",
+      "name": "Slowing Strike",
+      "path": "resources/feat_slowing_strike_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_talmandor_s_shout__losk_",
+      "name": "Talmandor's Shout",
+      "path": "resources/feat_talmandor_s_shout_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hungry_blade__losk_",
+      "name": "Hungry Blade",
+      "path": "resources/feat_hungry_blade_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unexpected_windfall__losk_",
+      "name": "Unexpected Windfall",
+      "path": "resources/spell_unexpected_windfall_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_wild_dance__losk_",
+      "name": "Wild Dance",
+      "path": "resources/feat_wild_dance_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ghostly_condemnation__losk_",
+      "name": "Ghostly Condemnation",
+      "path": "resources/feat_ghostly_condemnation_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_smile_at_failure__losk_",
+      "name": "Smile at Failure",
+      "path": "resources/feat_smile_at_failure_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "the_dancers_song__losk_",
+      "name": "The Dancers' Song",
+      "path": "resources/item_the_dancers_song_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.116394+00:00"
+    },
+    {
+      "id": "echo_jump__losk_",
+      "name": "Echo Jump",
+      "path": "resources/spell_echo_jump_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "aurosrath__losk_",
+      "name": "Aurosrath",
+      "path": "resources/monster_aurosrath_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "valiant_anthem__losk_",
+      "name": "Valiant Anthem",
+      "path": "resources/spell_valiant_anthem_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_lead_by_example__losk_",
+      "name": "Lead by Example",
+      "path": "resources/feat_lead_by_example_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_lost_in_the_crowd__losk_",
+      "name": "Lost in the Crowd",
+      "path": "resources/feat_lost_in_the_crowd_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_opportune_opening__losk_",
+      "name": "Opportune Opening",
+      "path": "resources/feat_opportune_opening_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "failed_prophet__losk_",
+      "name": "Failed Prophet",
+      "path": "resources/monster_failed_prophet_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "feat_interpose__losk_",
+      "name": "Interpose",
+      "path": "resources/feat_interpose_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lion_s_call__losk_",
+      "name": "Lion's Call",
+      "path": "resources/item_lion_s_call_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.113598+00:00"
+    },
+    {
+      "id": "feat_mercenary_motivation__losk_",
+      "name": "Mercenary Motivation",
+      "path": "resources/feat_mercenary_motivation_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vicious_howl__losk_",
+      "name": "Vicious Howl",
+      "path": "resources/spell_vicious_howl_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "keep_stone_amulet__losk_",
+      "name": "Keep Stone Amulet",
+      "path": "resources/item_keep_stone_amulet_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.112760+00:00"
+    },
+    {
+      "id": "feat_master_merchant__losk_",
+      "name": "Master Merchant",
+      "path": "resources/feat_master_merchant_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_eagle_knight_dedication__losk_",
+      "name": "Eagle Knight Dedication",
+      "path": "resources/feat_eagle_knight_dedication_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shawl_of_seasons__losk_",
+      "name": "Shawl of Seasons",
+      "path": "resources/item_shawl_of_seasons_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.115415+00:00"
+    },
+    {
+      "id": "greater_trudd_s_strenght__losk_",
+      "name": "Greater Trudd's Strenght",
+      "path": "resources/item_greater_trudd_s_strenght_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.116925+00:00"
+    },
+    {
+      "id": "feat_prophet_of_kalistrade_dedication__losk_",
+      "name": "Prophet of Kalistrade Dedication",
+      "path": "resources/feat_prophet_of_kalistrade_dedication_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_expert_prophet_spellcasting__losk_",
+      "name": "Expert Prophet Spellcasting",
+      "path": "resources/feat_expert_prophet_spellcasting_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "emperor_s_peak_quartz_bracelet__losk_",
+      "name": "Emperor's Peak Quartz Bracelet",
+      "path": "resources/item_emperor_s_peak_quartz_bracelet_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.110976+00:00"
+    },
+    {
+      "id": "bolka_s_blessing__losk_",
+      "name": "Bolka's Blessing",
+      "path": "resources/item_bolka_s_blessing_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.109533+00:00"
+    },
+    {
+      "id": "feat_soul_oubliette__losk_",
+      "name": "Soul Oubliette",
+      "path": "resources/feat_soul_oubliette_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stalwart_chant__losk_",
+      "name": "Stalwart Chant",
+      "path": "resources/feat_stalwart_chant_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bibliodaemon__losk_",
+      "name": "Bibliodaemon",
+      "path": "resources/monster_bibliodaemon_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "greater_godrending_ammunition__losk_",
+      "name": "Greater Godrending Ammunition",
+      "path": "resources/item_greater_godrending_ammunition_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.111905+00:00"
+    },
+    {
+      "id": "feat_prophet_s_lockbox__losk_",
+      "name": "Prophet's Lockbox",
+      "path": "resources/feat_prophet_s_lockbox_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vengeful_remnant__losk_",
+      "name": "Vengeful Remnant",
+      "path": "resources/feat_vengeful_remnant_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_blessed_sentinel__losk_",
+      "name": "Blessed Sentinel",
+      "path": "resources/feat_blessed_sentinel_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "memory_ribbon__losk_",
+      "name": "Memory Ribbon",
+      "path": "resources/item_memory_ribbon_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.113971+00:00"
+    },
+    {
+      "id": "feat_commitment_to_equality__losk_",
+      "name": "Commitment to Equality",
+      "path": "resources/feat_commitment_to_equality_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_headless_haunt__losk_",
+      "name": "Headless Haunt",
+      "path": "resources/feat_headless_haunt_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_elven_persistence__losk_",
+      "name": "Elven Persistence",
+      "path": "resources/feat_elven_persistence_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_kols_s_oath__losk_",
+      "name": "Greater Kols's Oath",
+      "path": "resources/item_greater_kols_s_oath_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.113178+00:00"
+    },
+    {
+      "id": "feat_commitment_to_liberty__losk_",
+      "name": "Commitment to Liberty",
+      "path": "resources/feat_commitment_to_liberty_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_close_contract__losk_",
+      "name": "Close Contract",
+      "path": "resources/feat_close_contract_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "the_tides_of_chaos__losk_",
+      "name": "The Tides of Chaos",
+      "path": "resources/deity_the_tides_of_chaos_losk.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_dread_blade__losk_",
+      "name": "Dread Blade",
+      "path": "resources/feat_dread_blade_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sudden_transposition__losk_",
+      "name": "Sudden Transposition",
+      "path": "resources/spell_sudden_transposition_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "spirit_ward__losk_",
+      "name": "Spirit Ward",
+      "path": "resources/spell_spirit_ward_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_commitment_to_justice__losk_",
+      "name": "Commitment to Justice",
+      "path": "resources/feat_commitment_to_justice_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stalwart_song__losk_",
+      "name": "Stalwart Song",
+      "path": "resources/feat_stalwart_song_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "beiran_frosthunt__losk_",
+      "name": "Beiran Frosthunt",
+      "path": "resources/monster_beiran_frosthunt_losk.rpg",
+      "updated_at": "2026-04-15T14:13:07.180006"
+    },
+    {
+      "id": "feat_demon_hunting_companion__losk_",
+      "name": "Demon-Hunting Companion",
+      "path": "resources/feat_demon_hunting_companion_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_wylderheart_dedication__losk_",
+      "name": "Wylderheart Dedication",
+      "path": "resources/feat_wylderheart_dedication_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kings_castle__losk_",
+      "name": "King's Castle",
+      "path": "resources/spell_king_s_castle_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_vanish_into_the_land__losk_",
+      "name": "Vanish into the Land",
+      "path": "resources/feat_vanish_into_the_land_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stir_allies__losk_",
+      "name": "Stir Allies",
+      "path": "resources/feat_stir_allies_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "trudd_s_strength__losk_",
+      "name": "Trudd's Strength",
+      "path": "resources/item_trudd_s_strength_losk.rpg",
+      "updated_at": "2026-04-20T18:19:34.116737+00:00"
+    },
+    {
+      "id": "feat_blackjacket_dedication__losk_",
+      "name": "Blackjacket Dedication",
+      "path": "resources/feat_blackjacket_dedication_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "jorngarl_s_harm__losk_",
+      "name": "Jorngarl's Harm",
+      "path": "resources/weapon_jorngarl_s_harm_losk.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_wounded_party__losk_",
+      "name": "Wounded Party",
+      "path": "resources/feat_wounded_party_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rapid_retreat__losk_",
+      "name": "Rapid Retreat",
+      "path": "resources/spell_rapid_retreat_losk.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_inflame_crowd__losk_",
+      "name": "Inflame Crowd",
+      "path": "resources/feat_inflame_crowd_losk.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}

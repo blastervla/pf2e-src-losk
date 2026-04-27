@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-losk",
+    "title": "PF2e Source: Lost Omens: Shining Kingdoms",
+    "description": "PF2e content pack for source Lost Omens: Shining Kingdoms.",
+    "sources": [
+      "losk"
+    ]
+  },
+  "counts": {
+    "resource_instances": 149,
+    "source_instances": 1
+  }
+}
